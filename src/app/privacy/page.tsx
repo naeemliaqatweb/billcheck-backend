@@ -15,7 +15,7 @@ export default function PrivacyPolicyPage() {
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-slate-700/60 text-slate-300 border border-slate-600/40">
             Privacy &amp; Security Policy
           </span>
-          <span className="text-xs text-slate-400">Last updated: November 20, 2026</span>
+          <span className="text-xs text-slate-400">Last updated: December 17, 2026</span>
         </div>
 
         <h1 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mb-4">
@@ -43,7 +43,7 @@ export default function PrivacyPolicyPage() {
             <strong>اہم وضاحت (Urdu):</strong> یہ ایپ ایک نجی و آزاد یوٹیلیٹی ٹول ہے۔ اس کا حکومتِ پاکستان، وزارتِ توانائی، یا کسی بھی سرکاری ڈسکوز کمپنی سے کوئی باضابطہ الحاق یا نمائندگی نہیں ہے۔ یہ ایپ صرف عوامی طور پر دستیاب ویب پورٹلز سے صارف کو اس کا جائز بل دکھانے میں مدد فراہم کرتی ہے۔
           </div>
 
-          <h3 className="text-sm font-bold text-amber-300 mb-2">
+          <h3 id="sources" className="text-sm font-bold text-amber-300 mb-2">
             Official Sources of Government &amp; Utility Information:
           </h3>
           <p className="text-xs text-amber-100/80 mb-2">
@@ -61,9 +61,8 @@ export default function PrivacyPolicyPage() {
             <div>• SEPCO: <a href="https://bill.pitc.com.pk/sepcobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/sepcobill</a></div>
             <div>• QESCO: <a href="https://bill.pitc.com.pk/qescobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/qescobill</a></div>
             <div>• TESCO: <a href="https://bill.pitc.com.pk/tescobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/tescobill</a></div>
-            <div>• K-Electric: <a href="https://www.ke.com.pk/customer-services/bill-and-e-services/" target="_blank" rel="noreferrer" className="underline text-sky-400">ke.com.pk</a></div>
             <div>• SNGPL: <a href="https://www.sngpl.com.pk/" target="_blank" rel="noreferrer" className="underline text-sky-400">sngpl.com.pk</a></div>
-            <div>• SSGC: <a href="https://viewbill.ssgc.com.pk/" target="_blank" rel="noreferrer" className="underline text-sky-400">viewbill.ssgc.com.pk</a></div>
+            <div>• SSGC: <a href="https://viewbill.ssgc.com.pk/web/" target="_blank" rel="noreferrer" className="underline text-sky-400">viewbill.ssgc.com.pk/web/</a></div>
           </div>
         </div>
 

@@ -147,7 +147,7 @@ export default function Home() {
           </h1>
 
           <p className="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto mb-4 font-normal leading-relaxed">
-            All 11 Electricity Companies (LESCO, MEPCO, IESCO, FESCO, GEPCO, etc.) &amp; Gas (SNGPL, SSGC) in one fast, private mobile app.
+            All 10 Electricity Companies (LESCO, MEPCO, IESCO, FESCO, GEPCO, etc.) &amp; Gas (SNGPL, SSGC) in one fast, private mobile app.
           </p>
           <p className="text-sm sm:text-base text-emerald-300/90 font-medium mb-10 font-arabic">
             تمام پاکستانی بجلی اور گیس کے بل فوری چیک، موازنہ اور آف لائن محفوظ کریں۔
@@ -247,7 +247,7 @@ export default function Home() {
 
           <div className="mb-8">
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-4 flex items-center gap-2">
-              <span>⚡</span> Electricity DISCOs (11)
+              <span>⚡</span> Electricity DISCOs (10)
             </h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
               {ELECTRICITY_PROVIDERS.map((p) => (
@@ -262,7 +262,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div>
+          <div className="mb-10">
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-4 flex items-center gap-2">
               <span>🔥</span> Gas Utilities (2)
             </h3>
@@ -279,6 +279,31 @@ export default function Home() {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+
+          {/* ── Official Sources of Bill Information ── */}
+          <div id="sources" className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6">
+            <h3 className="text-sm font-bold text-emerald-400 mb-2">
+              Official Sources of Bill Information
+            </h3>
+            <p className="text-xs text-slate-300 mb-4">
+              All duplicate bill documents and billing details displayed in BillCheck PK are fetched directly from the official public utility web portals listed below:
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-xs text-slate-300 font-mono">
+              <div>• PITC: <a href="https://bill.pitc.com.pk/" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk</a></div>
+              <div>• LESCO: <a href="https://bill.pitc.com.pk/lescobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/lescobill</a></div>
+              <div>• IESCO: <a href="https://bill.pitc.com.pk/iescobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/iescobill</a></div>
+              <div>• FESCO: <a href="https://bill.pitc.com.pk/fescobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/fescobill</a></div>
+              <div>• MEPCO: <a href="https://bill.pitc.com.pk/mepcobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/mepcobill</a></div>
+              <div>• GEPCO: <a href="https://bill.pitc.com.pk/gepcobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/gepcobill</a></div>
+              <div>• PESCO: <a href="https://bill.pitc.com.pk/pescobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/pescobill</a></div>
+              <div>• HESCO: <a href="https://bill.pitc.com.pk/hescobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/hescobill</a></div>
+              <div>• SEPCO: <a href="https://bill.pitc.com.pk/sepcobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/sepcobill</a></div>
+              <div>• QESCO: <a href="https://bill.pitc.com.pk/qescobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/qescobill</a></div>
+              <div>• TESCO: <a href="https://bill.pitc.com.pk/tescobill" target="_blank" rel="noreferrer" className="underline text-sky-400">bill.pitc.com.pk/tescobill</a></div>
+              <div>• SNGPL: <a href="https://www.sngpl.com.pk/" target="_blank" rel="noreferrer" className="underline text-sky-400">sngpl.com.pk</a></div>
+              <div>• SSGC: <a href="https://viewbill.ssgc.com.pk/web/" target="_blank" rel="noreferrer" className="underline text-sky-400">viewbill.ssgc.com.pk/web/</a></div>
             </div>
           </div>
         </div>
